@@ -1,1 +1,1 @@
-[Github](url) [YouTube](url) [Twitter/X](url) [Discord]()
+[Github](https://github.com/Black-Cat-Wolf-Entertainment/Scarletts-Den-Bedrock) [YouTube](https://www.youtube.com/@ScarlettsDenMCOfficial) [Twitter/X](https://x.com/ScarlettsDenMC) [Discord](https://discord.gg/54sEZy36FC)
