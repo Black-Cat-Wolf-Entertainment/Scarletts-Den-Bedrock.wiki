@@ -1,1 +1,1 @@
-hi
+[Github](url) [YouTube](url) [Twitter/X](url) [Discord]()
