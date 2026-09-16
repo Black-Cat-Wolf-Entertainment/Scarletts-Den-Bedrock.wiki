@@ -2,7 +2,7 @@
 **Here is where you can find how to use the addon and what needs to be activated(ET if necessary)**
 ***
 
-### **SPECIAL ITEMS FOR SCARLETT's DEN**
+### **SPECIAL ITEMS FOR SCARLETT'S DEN**
 > Here you will have 3(might change overtime) items in your hotbar
 1. Changelog book(Tracks what changes are made and tells you info about the addon)
 2. Recipe Book WIP (Tells you what can be crafted in the palm of your hands! Loosely inspired by FTB's Tinkers Construct)
